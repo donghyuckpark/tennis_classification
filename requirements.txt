@@ -1,0 +1,13 @@
+# Python 3.10 - 3.12 (64-bit)
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+jax==0.4.38
+jaxlib==0.4.38
+torch==2.8.0
+imageio-ffmpeg==0.6.0
+Pillow==11.3.0
+matplotlib==3.10.3
+pycairo==1.27.0; sys_platform == "win32" and platform_machine == "AMD64"
+cairocffi==1.7.1; sys_platform != "win32"
